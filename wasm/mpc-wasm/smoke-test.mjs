@@ -8,7 +8,7 @@
 //
 // Run with:  node smoke-test.mjs
 
-import { loadMpcWasm } from './pkg/loader.js';
+import { loadMpcWasm } from './pkg/node.js';
 
 async function main() {
   console.log('[smoke] loading mpc-wasm…');

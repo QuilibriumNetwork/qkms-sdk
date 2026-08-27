@@ -1,0 +1,26 @@
+{
+  "name": "@quilibrium/dkls23-wasm",
+  "version": "0.1.0",
+  "description": "Browser and Node.js WASM bindings for Quilibrium DKLs23 threshold ECDSA",
+  "type": "module",
+  "main": "./node/dkls23wasm.js",
+  "module": "./browser/dkls23wasm.js",
+  "types": "./browser/dkls23wasm.d.ts",
+  "exports": {
+    ".": {
+      "types": "./browser/dkls23wasm.d.ts",
+      "browser": "./browser/dkls23wasm.js",
+      "node": "./node/dkls23wasm.js",
+      "import": "./browser/dkls23wasm.js",
+      "default": "./browser/dkls23wasm.js"
+    }
+  },
+  "files": [
+    "browser",
+    "node"
+  ],
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  }
+}

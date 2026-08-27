@@ -7,8 +7,7 @@ dist/
 *.tsbuildinfo
 .turbo/
 
-# Wasm build outputs (committed binaries live in pkg/)
-wasm/mpc-wasm/pkg/mpc.wasm
+# Publishable wasm binaries under wasm/*/pkg are intentionally committed.
 
 # Next.js
 .next/

@@ -1,0 +1,31 @@
+/* tslint:disable */
+/* eslint-disable */
+export const memory: WebAssembly.Memory;
+export const js_dkls23_dkg_finalize: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_dkg_init: (a: number, b: number, c: number, d: number, e: number, f: number, g: number) => [number, number];
+export const js_dkls23_dkg_round1: (a: number, b: number) => [number, number];
+export const js_dkls23_dkg_round2: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_dkg_round3: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_get_public_key: (a: number, b: number) => [number, number];
+export const js_dkls23_init: () => void;
+export const js_dkls23_refresh_finalize: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_refresh_init: (a: number, b: number, c: number, d: number, e: number) => [number, number];
+export const js_dkls23_refresh_round1: (a: number, b: number) => [number, number];
+export const js_dkls23_refresh_round2: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_refresh_round3: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_resize_init: (a: number, b: number, c: number, d: number, e: number, f: number, g: number, h: number, i: number) => [number, number];
+export const js_dkls23_resize_round1: (a: number, b: number) => [number, number];
+export const js_dkls23_resize_round2: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_sign_finalize: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_sign_init: (a: number, b: number, c: number, d: number, e: number, f: number, g: number, h: number) => [number, number];
+export const js_dkls23_sign_round1: (a: number, b: number) => [number, number];
+export const js_dkls23_sign_round2: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_sign_round3: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_dkls23_validate_key_share: (a: number, b: number) => [number, number];
+export const __wbindgen_exn_store: (a: number) => void;
+export const __externref_table_alloc: () => number;
+export const __wbindgen_externrefs: WebAssembly.Table;
+export const __wbindgen_malloc: (a: number, b: number) => number;
+export const __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
+export const __wbindgen_free: (a: number, b: number, c: number) => void;
+export const __wbindgen_start: () => void;

@@ -1,14 +1,17 @@
 {
-  "name": "@quilibrium/qkms-sdk",
-  "version": "2.1.0",
+  "name": "qkms-sdk-monorepo",
+  "version": "0.0.0",
+  "private": true,
   "description": "Threshold MPC key management JavaScript SDK backed by QKMS",
   "scripts": {
     "build": "pnpm -r --filter './packages/**' build",
     "test": "pnpm -r --filter './packages/**' test",
+    "test:package": "node scripts/package-smoke-test.mjs",
     "test:all": "./test.sh",
     "clean": "pnpm -r exec rm -rf dist node_modules"
   },
   "devDependencies": {
+    "tsx": "^4.20.6",
     "typescript": "^5.6.3"
   },
   "packageManager": "pnpm@10.8.1"

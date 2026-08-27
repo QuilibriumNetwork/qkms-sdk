@@ -18,7 +18,7 @@ export async function initAllWasm(): Promise<void> {
   // Dynamic imports so we can call the default export (init function)
   // without triggering top-level wasm access.
   try {
-    const channelwasm = await import('channelwasm');
+    const channelwasm = await import('@quilibrium/channel-wasm');
     if (typeof channelwasm.default === 'function') {
       await channelwasm.default();
     }
@@ -27,7 +27,7 @@ export async function initAllWasm(): Promise<void> {
   }
 
   try {
-    const dkls23wasm = await import('dkls23wasm');
+    const dkls23wasm = await import('@quilibrium/dkls23-wasm');
     if (typeof dkls23wasm.default === 'function') {
       await dkls23wasm.default();
     }
@@ -36,7 +36,7 @@ export async function initAllWasm(): Promise<void> {
   }
 
   try {
-    const bls48581wasm = await import('bls48581wasm');
+    const bls48581wasm = await import('@quilibrium/bls48581-wasm');
     if (typeof bls48581wasm.default === 'function') {
       await bls48581wasm.default();
     }
@@ -45,7 +45,7 @@ export async function initAllWasm(): Promise<void> {
   }
 
   try {
-    const bulletproofswasm = await import('bulletproofswasm');
+    const bulletproofswasm = await import('@quilibrium/bulletproofs-wasm');
     if (typeof bulletproofswasm.default === 'function') {
       await bulletproofswasm.default();
     }

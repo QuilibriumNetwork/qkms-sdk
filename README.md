@@ -13,6 +13,8 @@ Embedded wallet SDK backed by [QKMS](https://quilibrium.com) threshold MPC key m
 | `@quilibrium/qkms-sdk-node` | Server-side SDK for Node.js backends |
 | `@quilibrium/qkms-sdk` | Vanilla JS SDK (no framework dependency) |
 
+The SDK packages depend on five publishable dual-runtime WASM packages under the same scope: `@quilibrium/dkls23-wasm`, `@quilibrium/channel-wasm`, `@quilibrium/bls48581-wasm`, `@quilibrium/bulletproofs-wasm`, and `@quilibrium/mpc-wasm`. Browser-aware bundlers select ESM entrypoints without Node filesystem imports; Node selects lazy local-file loaders.
+
 ## Supported Key Types
 
 | Key Type | Protocol | Chain | Address Format |
@@ -314,6 +316,9 @@ pnpm build
 
 # Run tests
 pnpm test
+
+# Pack every npm workspace and test a clean Node + Vite consumer install
+pnpm test:package
 
 # Run protocol smoke tests
 cd wasm/mpc-wasm && node smoke-test.mjs

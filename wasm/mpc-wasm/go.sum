@@ -1,5 +1,7 @@
 filippo.io/edwards25519 v1.0.0-rc.1 h1:m0VOOB23frXZvAOK44usCgLWvtsxIoMCTBGJZlpmGfU=
 filippo.io/edwards25519 v1.0.0-rc.1/go.mod h1:N1IkdkCkiLB6tki+MYJoSx2JTY9NUlxZE7eHn5EwJns=
+github.com/QuilibriumNetwork/ceremonyclient/nekryptology v0.0.0-20260629054459-62b60eeabf3d h1:WcQsP+7sge7MIIy8NCmS8Dj3YjP1FR+5OfVxMyycr/8=
+github.com/QuilibriumNetwork/ceremonyclient/nekryptology v0.0.0-20260629054459-62b60eeabf3d/go.mod h1:PcBE7CaOg+cp8n4HSqwTHhIVF9JYGmRbeqFhkDlzPNg=
 github.com/aead/siphash v1.0.1/go.mod h1:Nywa3cDsYNNK3gaciGTWPwHt0wlpNV15vwmswBAUSII=
 github.com/btcsuite/btcd v0.20.1-beta/go.mod h1:wVuoA8VJLEcwgqHBwHmzLRazpKxTv13Px/pDuV7OomQ=
 github.com/btcsuite/btcd v0.21.0-beta.0.20201114000516-e9c7a5ac6401 h1:0tjUthKCaF8zwF9Qg7lfnep0xdo4n8WiFUfQPaMHX6g=

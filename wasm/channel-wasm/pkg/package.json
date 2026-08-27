@@ -1,0 +1,26 @@
+{
+  "name": "@quilibrium/channel-wasm",
+  "version": "0.1.0",
+  "description": "Browser and Node.js WASM bindings for Quilibrium secure channels",
+  "type": "module",
+  "main": "./node/channelwasm.js",
+  "module": "./browser/channelwasm.js",
+  "types": "./browser/channelwasm.d.ts",
+  "exports": {
+    ".": {
+      "types": "./browser/channelwasm.d.ts",
+      "browser": "./browser/channelwasm.js",
+      "node": "./node/channelwasm.js",
+      "import": "./browser/channelwasm.js",
+      "default": "./browser/channelwasm.js"
+    }
+  },
+  "files": [
+    "browser",
+    "node"
+  ],
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  }
+}

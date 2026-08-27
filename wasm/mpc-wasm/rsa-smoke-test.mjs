@@ -18,7 +18,7 @@
 //
 // Run with:  node rsa-smoke-test.mjs
 
-import { loadMpcWasm } from './pkg/loader.js';
+import { loadMpcWasm } from './pkg/node.js';
 import { generateKeyPairSync, createHash, constants, privateDecrypt } from 'node:crypto';
 
 function bnFromBytes(bytes) {

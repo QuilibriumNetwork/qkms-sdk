@@ -10,7 +10,7 @@
 // (js_sign_ed448, js_get_pubkey_*) take base64-encoded byte strings and
 // return either bare base64 strings or base64-quoted JSON-style strings.
 
-import * as channelwasm from 'channelwasm';
+import * as channelwasm from '@quilibrium/channel-wasm';
 import type { SidecarIdentity } from '../types.js';
 import type { StorageAdapter } from '../storage/adapter.js';
 

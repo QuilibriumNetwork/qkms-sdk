@@ -10,7 +10,7 @@
 // boundary so the on-wire ClientData/partyContributions stay compatible
 // with the existing Go server sidecar.
 
-import * as dkls23wasm from 'dkls23wasm';
+import * as dkls23wasm from '@quilibrium/dkls23-wasm';
 import type { QkmsRpcClient } from '../../client.js';
 import type { QkmsTask } from '../../types.js';
 import type { ProtocolSession, SessionContext } from '../dispatch.js';

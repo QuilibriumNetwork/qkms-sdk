@@ -30,7 +30,7 @@
     "test": "echo 'no tests yet'"
   },
   "dependencies": {
-    "@quilibrium/qkms-sdk-core": "workspace:*"
+    "@quilibrium/qkms-sdk-core": "workspace:^"
   },
   "peerDependencies": {
     "react": ">=18"

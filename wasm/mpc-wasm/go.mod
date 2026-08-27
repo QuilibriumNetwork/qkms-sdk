@@ -17,4 +17,4 @@ require (
 	golang.org/x/sys v0.8.0 // indirect
 )
 
-replace source.quilibrium.com/quilibrium/monorepo/nekryptology => ../../../ceremonyclient/nekryptology
+replace source.quilibrium.com/quilibrium/monorepo/nekryptology => github.com/QuilibriumNetwork/ceremonyclient/nekryptology v0.0.0-20260629054459-62b60eeabf3d

@@ -1,0 +1,30 @@
+/* tslint:disable */
+/* eslint-disable */
+export const memory: WebAssembly.Memory;
+export const js_alt_generator: () => [number, number];
+export const js_generate_input_commitments: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_generate_range_proof: (a: number, b: number, c: number, d: number, e: bigint) => [number, number];
+export const js_hash_to_scalar: (a: number, b: number) => [number, number];
+export const js_keygen: () => [number, number];
+export const js_point_addition: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_point_subtraction: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_scalar_addition: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_scalar_inverse: (a: number, b: number) => [number, number];
+export const js_scalar_mult: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_scalar_mult_hash_to_scalar: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_scalar_mult_point: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_scalar_subtraction: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_scalar_to_point: (a: number, b: number) => [number, number];
+export const js_sign_hidden: (a: number, b: number, c: number, d: number, e: number, f: number, g: number, h: number) => [number, number];
+export const js_sign_simple: (a: number, b: number, c: number, d: number) => [number, number];
+export const js_sum_check: (a: number, b: number, c: number, d: number, e: number, f: number, g: number, h: number) => [number, number];
+export const js_verify_hidden: (a: number, b: number, c: number, d: number, e: number, f: number, g: number, h: number, i: number, j: number, k: number, l: number, m: number, n: number) => [number, number];
+export const js_verify_range_proof: (a: number, b: number, c: number, d: number, e: bigint) => [number, number];
+export const js_verify_simple: (a: number, b: number, c: number, d: number, e: number, f: number) => [number, number];
+export const __wbindgen_exn_store: (a: number) => void;
+export const __externref_table_alloc: () => number;
+export const __wbindgen_externrefs: WebAssembly.Table;
+export const __wbindgen_free: (a: number, b: number, c: number) => void;
+export const __wbindgen_malloc: (a: number, b: number) => number;
+export const __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
+export const __wbindgen_start: () => void;

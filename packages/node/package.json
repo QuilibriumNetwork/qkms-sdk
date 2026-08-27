@@ -22,7 +22,7 @@
     "test": "echo 'no tests yet'"
   },
   "dependencies": {
-    "@quilibrium/qkms-sdk-core": "workspace:*",
+    "@quilibrium/qkms-sdk-core": "workspace:^",
     "viem": "^2.37.5"
   },
   "devDependencies": {

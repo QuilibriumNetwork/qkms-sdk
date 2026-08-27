@@ -12,15 +12,9 @@
 //
 // Run from this directory:  node bls-smoke-test.mjs
 
-import * as bls from '../../../ceremonyclient/crates/bls48581-wasm/pkg/bls48581wasm.js';
-import { readFile } from 'node:fs/promises';
-import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import * as bls from '../bls48581-wasm/pkg/node/bls48581wasm.js';
 
-const here = dirname(fileURLToPath(import.meta.url));
-const wasmPath = join(here, '../../../ceremonyclient/crates/bls48581-wasm/pkg/bls48581wasm_bg.wasm');
-const wasmBytes = await readFile(wasmPath);
-await bls.default({ module_or_path: wasmBytes });
+await bls.default();
 
 function unwrap(json, label) {
   const v = JSON.parse(json);
