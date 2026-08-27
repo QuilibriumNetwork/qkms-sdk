@@ -1,0 +1,26 @@
+{
+  "name": "@quilibrium/bulletproofs-wasm",
+  "version": "0.1.0",
+  "description": "Browser and Node.js WASM bindings for Quilibrium Bulletproofs",
+  "type": "module",
+  "main": "./node/bulletproofswasm.js",
+  "module": "./browser/bulletproofswasm.js",
+  "types": "./browser/bulletproofswasm.d.ts",
+  "exports": {
+    ".": {
+      "types": "./browser/bulletproofswasm.d.ts",
+      "browser": "./browser/bulletproofswasm.js",
+      "node": "./node/bulletproofswasm.js",
+      "import": "./browser/bulletproofswasm.js",
+      "default": "./browser/bulletproofswasm.js"
+    }
+  },
+  "files": [
+    "browser",
+    "node"
+  ],
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  }
+}

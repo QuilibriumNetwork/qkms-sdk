@@ -1,0 +1,26 @@
+{
+  "name": "@quilibrium/bls48581-wasm",
+  "version": "0.1.0",
+  "description": "Browser and Node.js WASM bindings for Quilibrium BLS48-581",
+  "type": "module",
+  "main": "./node/bls48581wasm.js",
+  "module": "./browser/bls48581wasm.js",
+  "types": "./browser/bls48581wasm.d.ts",
+  "exports": {
+    ".": {
+      "types": "./browser/bls48581wasm.d.ts",
+      "browser": "./browser/bls48581wasm.js",
+      "node": "./node/bls48581wasm.js",
+      "import": "./browser/bls48581wasm.js",
+      "default": "./browser/bls48581wasm.js"
+    }
+  },
+  "files": [
+    "browser",
+    "node"
+  ],
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  }
+}

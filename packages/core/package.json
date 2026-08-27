@@ -9,6 +9,7 @@
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
+      "browser": "./dist/browser.js",
       "import": "./dist/index.js"
     },
     "./sidecar": {
@@ -17,6 +18,7 @@
     },
     "./storage": {
       "types": "./dist/storage/index.d.ts",
+      "browser": "./dist/storage/browser.js",
       "import": "./dist/storage/index.js"
     },
     "./wallets": {
@@ -31,18 +33,18 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "clean": "rm -rf dist",
-    "test": "npx tsx --test src/**/*.test.ts"
+    "test": "tsx --test src/**/*.test.ts"
   },
   "dependencies": {
     "@noble/curves": "^1.6.0",
     "@noble/hashes": "^1.5.0",
     "@scure/base": "^1.1.9",
     "idb": "^8.0.0",
-    "dkls23wasm": "file:../../../ceremonyclient/crates/dkls23-wasm/pkg",
-    "channelwasm": "file:../../../ceremonyclient/crates/channel-wasm/pkg",
-    "bls48581wasm": "file:../../../ceremonyclient/crates/bls48581-wasm/pkg",
-    "bulletproofswasm": "file:../../../ceremonyclient/crates/bulletproofs-wasm/pkg",
-    "@quilibrium/mpc-wasm": "file:../../wasm/mpc-wasm/pkg"
+    "@quilibrium/dkls23-wasm": "workspace:^",
+    "@quilibrium/channel-wasm": "workspace:^",
+    "@quilibrium/bls48581-wasm": "workspace:^",
+    "@quilibrium/bulletproofs-wasm": "workspace:^",
+    "@quilibrium/mpc-wasm": "workspace:^"
   },
   "peerDependencies": {
     "viem": "^2.0.0"

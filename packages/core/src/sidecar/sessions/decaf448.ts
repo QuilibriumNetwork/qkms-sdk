@@ -25,7 +25,7 @@
 //   The Lagrange-coefficient and polynomial-evaluation arithmetic uses BigInt
 //   over the curve order (a 446-bit prime, RFC 8032).
 
-import * as bulletproofs from 'bulletproofswasm';
+import * as bulletproofs from '@quilibrium/bulletproofs-wasm';
 import type { QkmsTask } from '../../types.js';
 import type { ProtocolSession, SessionContext } from '../dispatch.js';
 

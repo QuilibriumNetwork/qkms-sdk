@@ -1,0 +1,38 @@
+diff --git a/crates/channel-wasm/src/lib.rs b/crates/channel-wasm/src/lib.rs
+index 07302a1..80460d0 100644
+--- a/crates/channel-wasm/src/lib.rs
++++ b/crates/channel-wasm/src/lib.rs
+@@ -261,7 +261,7 @@ pub fn js_sender_x3dh(input: &str) -> String {
+   let json: Result<SenderX3DH, serde_json::Error> = serde_json::from_str(input);
+   match json {
+     Ok(params) => {
+-      return sender_x3dh(&params.sending_identity_private_key, &params.sending_ephemeral_private_key, &params.receiving_identity_key, &params.receiving_signed_pre_key, params.session_key_length);
++      return sender_x3dh(&params.sending_identity_private_key, &params.sending_ephemeral_private_key, &params.receiving_identity_key, &params.receiving_signed_pre_key, params.session_key_length as u64);
+     }
+     Err(e) => {
+       return e.to_string();
+@@ -274,7 +274,7 @@ pub fn js_receiver_x3dh(input: &str) -> String {
+   let json: Result<ReceiverX3DH, serde_json::Error> = serde_json::from_str(input);
+   match json {
+     Ok(params) => {
+-      return receiver_x3dh(&params.sending_identity_private_key, &params.sending_signed_private_key, &params.receiving_identity_key, &params.receiving_ephemeral_key, params.session_key_length);
++      return receiver_x3dh(&params.sending_identity_private_key, &params.sending_signed_private_key, &params.receiving_identity_key, &params.receiving_ephemeral_key, params.session_key_length as u64);
+     }
+     Err(e) => {
+       return e.to_string();
+@@ -592,7 +592,7 @@ pub fn js_triple_ratchet_resize(params: &str) -> String {
+   let json: Result<ResizeRequest, serde_json::Error> = serde_json::from_str(params);
+   match json {
+     Ok(request) => {
+-      return serde_json::to_string(&triple_ratchet_resize(request.ratchet_state, request.other, request.id, request.total)).unwrap_or_else(|e| e.to_string());
++      return serde_json::to_string(&triple_ratchet_resize(request.ratchet_state, request.other, request.id as u64, request.total as u64)).unwrap_or_else(|e| e.to_string());
+     }
+     Err(e) => {
+       return e.to_string();
+diff --git a/crates/channel/src/lib.rs b/crates/channel/src/lib.rs
+index 0d201b1..b3e4234 100644
+--- a/crates/channel/src/lib.rs
++++ b/crates/channel/src/lib.rs
+@@ -19 +19 @@ uniffi::include_scaffolding!("lib");
+-#[derive(Debug, thiserror::Error)]
++#[derive(Debug, Serialize, thiserror::Error)]

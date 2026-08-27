@@ -23,7 +23,7 @@
 //   Signing uses gnark-crypto HashToCurveG2Svdw with
 //   DST = "BLS_SIG_BLS12381G1_XMD:SHA-256_SSWU_RO_NUL_".
 
-import * as bls48581 from 'bls48581wasm';
+import * as bls48581 from '@quilibrium/bls48581-wasm';
 import { loadMpcWasm, type MpcWasmApi } from '@quilibrium/mpc-wasm';
 import type { QkmsTask } from '../../types.js';
 import type { ProtocolSession, SessionContext } from '../dispatch.js';

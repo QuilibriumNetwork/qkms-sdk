@@ -15,7 +15,7 @@
 //   Round 1 = ack   (receiver → sender)
 //   Round 2+ = protocol data (offset by E2EE_ROUND_PROTOCOL_START)
 
-import * as channelwasm from 'channelwasm';
+import * as channelwasm from '@quilibrium/channel-wasm';
 import type { QkmsRpcClient } from '../client.js';
 import type { SidecarIdentity } from '../types.js';
 

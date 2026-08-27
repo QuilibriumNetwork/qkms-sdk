@@ -7,26 +7,9 @@
 //
 // Run from this directory:  node bls12381-smoke-test.mjs
 
-import { readFile } from 'node:fs/promises';
-import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import { loadMpcWasm } from './pkg/node.js';
 
-const here = dirname(fileURLToPath(import.meta.url));
-
-// ---- Load Go wasm runtime ----
-const go = await import(join(here, 'pkg/wasm_exec.js'));
-const Go = globalThis.Go;
-const goInst = new Go();
-const wasmPath = join(here, 'pkg/mpc.wasm');
-const wasmBytes = await readFile(wasmPath);
-const { instance } = await WebAssembly.instantiate(wasmBytes, goInst.importObject);
-goInst.run(instance); // starts the Go main goroutine
-
-// Wait for globalThis.mpcWasm.ready
-while (!globalThis.mpcWasm?.ready) {
-  await new Promise((r) => setTimeout(r, 50));
-}
-const api = globalThis.mpcWasm;
+const api = await loadMpcWasm();
 console.log('[bls12381] mpc-wasm loaded, BLS12-381 handlers available');
 
 function call(method, req) {
